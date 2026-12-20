@@ -10,6 +10,10 @@ A small, runnable demonstration of the ideas from the *Harness Engineering* two-
 This repo is not a framework. It's a worked example you can clone, break, and fix, so the
 concepts stop being abstract.
 
+## Slides
+![Harness Engineering slides cover](Harness%20Engineering.png)
+📊 [Harness Engineering](Harness-Engineering.pdf)
+
 ## What's inside
 
 | Building block | Where it lives | What it demonstrates |
