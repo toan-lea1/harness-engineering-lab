@@ -1,7 +1,7 @@
 # Harness Engineering — Practice Repo
 
 A small, runnable demonstration of the ideas from the *Harness Engineering* two-part series
-(NashTech Blog), especially **Part 2: "Your First Harness"**.
+(NashTech Blog):
 
 - Part 1: [Harness Engineering (Part 1): Not Another Buzzword!](https://blog.nashtechglobal.com/?p=145250&preview=true)
 - Part 2: [Harness Engineering (Part 2): How to Build Your First AI Harness](https://blog.nashtechglobal.com/?p=145237&preview=true)
