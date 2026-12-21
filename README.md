@@ -3,16 +3,15 @@
 A small, runnable demonstration of the ideas from the *Harness Engineering* two-part series
 (NashTech Blog), especially **Part 2: "Your First Harness"**.
 
-- Part 1: [Harness Engineering (Part 1): Not Another Buzzword!](https://blog.nashtechglobal.com/?p=145237)
-- Part 2: builds the five practical building blocks — Instructions, Constraints, Feedback,
-  Memory, and Orchestration — starting from "an empty Markdown file."
+- Part 1: [Harness Engineering (Part 1): Not Another Buzzword!](https://blog.nashtechglobal.com/?p=145250&preview=true)
+- Part 2: [Harness Engineering (Part 2): How to Build Your First AI Harness](https://blog.nashtechglobal.com/?p=145237&preview=true)
 
 This repo is not a framework. It's a worked example you can clone, break, and fix, so the
 concepts stop being abstract.
 
 ## Slides
 ![Harness Engineering slides cover](Harness%20Engineering.png)
-📊 [Harness Engineering](Harness Engineering.pdf)
+📊 [Harness Engineering](Harness%20Engineering.pdf)
 
 ## What's inside
 
