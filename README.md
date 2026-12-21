@@ -12,7 +12,7 @@ concepts stop being abstract.
 
 ## Slides
 ![Harness Engineering slides cover](Harness%20Engineering.png)
-📊 [Harness Engineering](Harness-Engineering.pdf)
+📊 [Harness Engineering](Harness Engineering.pdf)
 
 ## What's inside
 
